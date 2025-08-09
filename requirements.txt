@@ -1,0 +1,6 @@
+PyYAML
+openai
+requests
+pandas
+tqdm
+google-ads

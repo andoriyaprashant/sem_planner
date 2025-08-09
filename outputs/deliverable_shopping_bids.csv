@@ -1,0 +1,41 @@
+keyword,suggested_cpc,target_cpc,meets_target,reason,implied_cpa,avg_monthly_searches,roas_score,profit_margin
+product buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+brand buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+compare product buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+cheap product buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+best product buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+product price buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+product review buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+buy product buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+product near me buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+product features buy online,0.324,1.0,True,Within Target CPC,16.2,2000,5.555555555555555,1.6400000000000001
+brand price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+product price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+cheap product price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+compare product price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+product features price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+product near me price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+best product price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+product price price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+product review price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+buy product price,0.48,1.0,True,Within Target CPC,24.0,1850,4.166666666666666,1.52
+buy product near me,0.69,1.0,True,Within Target CPC,34.5,1700,3.3333333333333335,1.4
+product price near me,0.69,1.0,True,Within Target CPC,34.5,1700,3.3333333333333335,1.4
+product price best review,0.648,1.0,True,Within Target CPC,32.4,1550,2.7777777777777777,1.28
+buy product best review,0.648,1.0,True,Within Target CPC,32.4,1550,2.7777777777777777,1.28
+compare product coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+cheap product coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+product near me coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+product features coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+product review coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+buy product coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+product coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+brand coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+best product coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+product price coupon,0.84,1.0,True,Within Target CPC,42.0,1400,2.380952380952381,1.1600000000000001
+product price comparison,1.104,1.0,False,Above Target CPC by 0.104,55.2,1250,2.083333333333333,1.04
+buy product comparison,1.104,1.0,False,Above Target CPC by 0.104,55.2,1250,2.083333333333333,1.04
+buy product features,0.972,1.0,True,Within Target CPC,48.6,1100,1.8518518518518516,0.9199999999999999
+product price features,0.972,1.0,True,Within Target CPC,48.6,1100,1.8518518518518516,0.9199999999999999
+product price official store,1.2,1.0,False,Above Target CPC by 0.2,60.0,950,1.6666666666666667,0.8
+buy product official store,1.2,1.0,False,Above Target CPC by 0.2,60.0,950,1.6666666666666667,0.8

@@ -1,0 +1,26 @@
+brand_website: "https://www.nike.com"
+competitor_website: "https://www.adidas.com"
+
+service_locations:
+  - "New York"
+  - "Los Angeles"
+  - "Chicago"
+
+budgets:
+  shopping_ads: 5000      
+  search_ads: 3000       
+  pmax_ads: 2000           
+
+target_cpa_usd: 25               # Desired cost per acquisition
+conversion_rate: 0.02            # 2% conversion rate assumption
+revenue_per_conversion: 120      # Average order value or revenue per conversion
+min_roas: 1.5                     # Minimum acceptable ROAS
+min_search_volume: 500            # Filter out keywords with less than this search volume
+
+currency: "USD"                   
+
+providers:
+  use_google_ads: false           
+  use_llm: true                   
+
+output_dir: "outputs"

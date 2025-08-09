@@ -1,0 +1,81 @@
+ad_group,keyword,match_types,avg_monthly_searches,suggested_cpc,implied_cpa,competition,roas_score,profit_margin
+Category Terms,product buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Category Terms,brand buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Category Terms,brand price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,product price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,cheap product price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,compare product price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,product features price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,best product price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,product price price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,product review price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,buy product price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Category Terms,brand near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Category Terms,product near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Category Terms,product best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Category Terms,brand best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Category Terms,compare product coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,cheap product coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,product features coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,product review coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,buy product coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,product coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,brand coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,best product coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,product price coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Category Terms,product price comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,best product comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,brand comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,product comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,buy product comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,product review comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,product features comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,cheap product comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,compare product comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Category Terms,compare product features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,cheap product features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,product features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,brand features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,product review features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,buy product features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,product features features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,best product features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,product price features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Category Terms,brand official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Category Terms,product official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,compare product buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,cheap product buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,best product buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,product price buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,product review buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,buy product buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,product near me buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,product features buy online,exact|phrase,2000,0.324,16.2,LOW,5.555555555555555,1.6400000000000001
+Long-tail Informational Queries,product near me price,exact|phrase,1850,0.48,24.0,MEDIUM,4.166666666666666,1.52
+Long-tail Informational Queries,buy product near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,product review near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,product price near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,best product near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,cheap product near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,compare product near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,product features near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,product near me near me,exact|phrase,1700,0.69,34.5,HIGH,3.3333333333333335,1.4
+Long-tail Informational Queries,product near me best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,product features best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,compare product best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,cheap product best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,best product best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,product price best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,product review best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,buy product best review,exact|phrase,1550,0.648,32.4,LOW,2.7777777777777777,1.28
+Long-tail Informational Queries,product near me coupon,exact|phrase,1400,0.84,42.0,MEDIUM,2.380952380952381,1.1600000000000001
+Long-tail Informational Queries,product near me comparison,exact|phrase,1250,1.104,55.2,HIGH,2.083333333333333,1.04
+Long-tail Informational Queries,product near me features,exact|phrase,1100,0.972,48.6,LOW,1.8518518518518516,0.9199999999999999
+Long-tail Informational Queries,product price official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,best product official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,buy product official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,product review official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,product features official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,product near me official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,cheap product official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8
+Long-tail Informational Queries,compare product official store,exact|phrase,950,1.2,60.0,MEDIUM,1.6666666666666667,0.8

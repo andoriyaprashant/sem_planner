@@ -1,0 +1,192 @@
+{
+  "Product Category Themes": [
+    {
+      "theme": "Product Buy",
+      "keywords": [
+        "product buy online"
+      ]
+    },
+    {
+      "theme": "Brand Buy",
+      "keywords": [
+        "brand buy online"
+      ]
+    },
+    {
+      "theme": "Compare Product",
+      "keywords": [
+        "compare product buy online",
+        "compare product price",
+        "compare product near me",
+        "compare product best review",
+        "compare product coupon",
+        "compare product comparison",
+        "compare product features",
+        "compare product official store"
+      ]
+    },
+    {
+      "theme": "Cheap Product",
+      "keywords": [
+        "cheap product buy online",
+        "cheap product price",
+        "cheap product near me",
+        "cheap product best review",
+        "cheap product coupon",
+        "cheap product comparison",
+        "cheap product features",
+        "cheap product official store"
+      ]
+    },
+    {
+      "theme": "Best Product",
+      "keywords": [
+        "best product buy online",
+        "best product price",
+        "best product near me",
+        "best product best review",
+        "best product coupon",
+        "best product comparison",
+        "best product features",
+        "best product official store"
+      ]
+    },
+    {
+      "theme": "Product Price",
+      "keywords": [
+        "product price buy online",
+        "product price",
+        "product price price",
+        "product price near me",
+        "product price best review",
+        "product price coupon",
+        "product price comparison",
+        "product price features",
+        "product price official store"
+      ]
+    },
+    {
+      "theme": "Product Review",
+      "keywords": [
+        "product review buy online",
+        "product review price",
+        "product review near me",
+        "product review best review",
+        "product review coupon",
+        "product review comparison",
+        "product review features",
+        "product review official store"
+      ]
+    },
+    {
+      "theme": "Buy Product",
+      "keywords": [
+        "buy product buy online",
+        "buy product price",
+        "buy product near me",
+        "buy product best review",
+        "buy product coupon",
+        "buy product comparison",
+        "buy product features",
+        "buy product official store"
+      ]
+    },
+    {
+      "theme": "Product Near",
+      "keywords": [
+        "product near me buy online",
+        "product near me price",
+        "product near me",
+        "product near me near me",
+        "product near me best review",
+        "product near me coupon",
+        "product near me comparison",
+        "product near me features",
+        "product near me official store"
+      ]
+    },
+    {
+      "theme": "Product Features",
+      "keywords": [
+        "product features buy online",
+        "product features price",
+        "product features near me",
+        "product features best review",
+        "product features coupon",
+        "product features comparison",
+        "product features",
+        "product features features",
+        "product features official store"
+      ]
+    },
+    {
+      "theme": "Brand Price",
+      "keywords": [
+        "brand price"
+      ]
+    },
+    {
+      "theme": "Brand Near",
+      "keywords": [
+        "brand near me"
+      ]
+    },
+    {
+      "theme": "Product Best",
+      "keywords": [
+        "product best review"
+      ]
+    },
+    {
+      "theme": "Brand Best",
+      "keywords": [
+        "brand best review"
+      ]
+    },
+    {
+      "theme": "Product Coupon",
+      "keywords": [
+        "product coupon"
+      ]
+    },
+    {
+      "theme": "Brand Coupon",
+      "keywords": [
+        "brand coupon"
+      ]
+    },
+    {
+      "theme": "Brand Comparison",
+      "keywords": [
+        "brand comparison"
+      ]
+    },
+    {
+      "theme": "Product Comparison",
+      "keywords": [
+        "product comparison"
+      ]
+    },
+    {
+      "theme": "Brand Features",
+      "keywords": [
+        "brand features"
+      ]
+    },
+    {
+      "theme": "Brand Official",
+      "keywords": [
+        "brand official store"
+      ]
+    },
+    {
+      "theme": "Product Official",
+      "keywords": [
+        "product official store"
+      ]
+    }
+  ],
+  "Use-case Based Themes": [],
+  "Demographic Themes": [],
+  "Seasonal/Event-Based Themes": []
+}
